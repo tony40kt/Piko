@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- White outer halo -->
+  <circle cx="128" cy="128" r="112" fill="#FFFFFF"/>
+
+  <!-- Heart -->
+  <path d="M128 204 C112 190 42 152 42 112 C42 68 82 54 110 74 C120 80 128 90 128 100 C128 90 136 80 146 74 C174 54 214 68 214 112 C214 152 144 190 128 204 Z" fill="#FF6B6B" stroke="#4A3728" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+
+  <!-- Shine -->
+  <ellipse cx="84" cy="92" rx="12" ry="18" fill="#FFFFFF" opacity="0.55" transform="rotate(-24 84 92)"/>
+</svg>

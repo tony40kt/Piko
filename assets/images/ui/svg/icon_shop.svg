@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- White outer halo -->
+  <circle cx="128" cy="128" r="112" fill="#FFFFFF"/>
+
+  <!-- Bag body -->
+  <rect x="78" y="102" width="100" height="96" rx="18" fill="#FF6B6B" stroke="#4A3728" stroke-width="10"/>
+
+  <!-- Handle -->
+  <path d="M 106 106 C 106 78 150 78 150 106" fill="none" stroke="#4A3728" stroke-width="12" stroke-linecap="round"/>
+
+  <!-- Coin accent -->
+  <circle cx="128" cy="150" r="20" fill="#FFD93D" stroke="#4A3728" stroke-width="8"/>
+  <circle cx="128" cy="150" r="11" fill="none" stroke="#E8B21E" stroke-width="4"/>
+  <ellipse cx="121" cy="143" rx="6" ry="10" fill="#FFFFFF" opacity="0.7" transform="rotate(-30 121 143)"/>
+</svg>

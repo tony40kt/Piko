@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 120" width="320" height="120">
+  <!-- Soft outer shadow -->
+  <rect x="10" y="14" width="300" height="100" rx="30" fill="#4A3728" fill-opacity="0.14"/>
+
+  <!-- Main rounded dialog panel -->
+  <rect x="10" y="10" width="300" height="96" rx="28" fill="#FFF8E7" stroke="#4A3728" stroke-width="10" stroke-linejoin="round"/>
+
+  <!-- Close button -->
+  <circle cx="278" cy="40" r="15" fill="#FF6B6B" stroke="#4A3728" stroke-width="6"/>
+  <path d="M271 33 L285 47 M285 33 L271 47" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- Title hint -->
+  <rect x="34" y="26" width="80" height="12" rx="6" fill="#E0AE79" opacity="0.6"/>
+  <path d="M34 46 H246" stroke="#E0AE79" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Body hint lines -->
+  <rect x="34" y="60" width="230" height="8" rx="4" fill="#E0AE79" opacity="0.5"/>
+  <rect x="34" y="76" width="180" height="8" rx="4" fill="#E0AE79" opacity="0.5"/>
+
+  <!-- Subtle inner top highlight -->
+  <path d="M40 22 Q160 15 280 22" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.85"/>
+</svg>

@@ -1,0 +1,112 @@
+{
+  "categories": [
+    {
+      "id": "furniture",
+      "names": {
+        "en": "Furniture",
+        "zh-TW": "家具",
+        "zh-CN": "家具"
+      }
+    },
+    {
+      "id": "animal",
+      "names": {
+        "en": "Animals",
+        "zh-TW": "動物",
+        "zh-CN": "动物"
+      }
+    },
+    {
+      "id": "decor",
+      "names": {
+        "en": "Decor",
+        "zh-TW": "裝飾",
+        "zh-CN": "装饰"
+      }
+    }
+  ],
+  "stickers": [
+    {
+      "id": "sofa",
+      "category": "furniture",
+      "asset": "assets/images/stickers/sticker_sofa.png",
+      "emoji": "🛋️",
+      "price": 0,
+      "names": {
+        "en": "Sofa",
+        "zh-TW": "沙發",
+        "zh-CN": "沙发"
+      }
+    },
+    {
+      "id": "bed",
+      "category": "furniture",
+      "asset": "assets/images/stickers/sticker_bed.png",
+      "emoji": "🛏️",
+      "price": 0,
+      "names": {
+        "en": "Bed",
+        "zh-TW": "單人床",
+        "zh-CN": "单人床"
+      }
+    },
+    {
+      "id": "dog",
+      "category": "animal",
+      "asset": "assets/images/stickers/sticker_dog.png",
+      "emoji": "🐶",
+      "price": 120,
+      "names": {
+        "en": "Puppy",
+        "zh-TW": "小狗",
+        "zh-CN": "小狗"
+      }
+    },
+    {
+      "id": "crab",
+      "category": "animal",
+      "asset": "assets/images/stickers/sticker_crab.png",
+      "emoji": "🦀",
+      "price": 200,
+      "names": {
+        "en": "Crab",
+        "zh-TW": "螃蟹",
+        "zh-CN": "螃蟹"
+      }
+    },
+    {
+      "id": "rainbow",
+      "category": "decor",
+      "asset": "assets/images/stickers/sticker_rainbow.png",
+      "emoji": "🌈",
+      "price": 100,
+      "names": {
+        "en": "Rainbow",
+        "zh-TW": "彩虹",
+        "zh-CN": "彩虹"
+      }
+    },
+    {
+      "id": "coconut_tree",
+      "category": "decor",
+      "asset": "assets/images/stickers/sticker_coconut_tree.png",
+      "emoji": "🌴",
+      "price": 80,
+      "names": {
+        "en": "Coconut tree",
+        "zh-TW": "椰子樹",
+        "zh-CN": "椰子树"
+      }
+    }
+  ],
+  "milestones": [
+    {
+      "target": 5,
+      "stickerId": "rainbow"
+    },
+    {
+      "target": 10,
+      "stickerId": "crab"
+    }
+  ]
+}

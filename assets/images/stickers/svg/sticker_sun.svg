@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- White sticker outer border -->
+  <g stroke="#FFFFFF" stroke-width="22" stroke-linejoin="round" stroke-linecap="round" fill="#FFFFFF">
+    <path d="M112 68 L128 18 L144 68 Z"/>
+    <path d="M112 68 L128 18 L144 68 Z" transform="rotate(45 128 128)"/>
+    <path d="M112 68 L128 18 L144 68 Z" transform="rotate(90 128 128)"/>
+    <path d="M112 68 L128 18 L144 68 Z" transform="rotate(135 128 128)"/>
+    <path d="M112 68 L128 18 L144 68 Z" transform="rotate(180 128 128)"/>
+    <path d="M112 68 L128 18 L144 68 Z" transform="rotate(225 128 128)"/>
+    <path d="M112 68 L128 18 L144 68 Z" transform="rotate(270 128 128)"/>
+    <path d="M112 68 L128 18 L144 68 Z" transform="rotate(315 128 128)"/>
+    <circle cx="128" cy="128" r="58"/>
+  </g>
+
+  <!-- Main sun shapes with #4A3728 10px outline -->
+  <g stroke="#4A3728" stroke-width="10" stroke-linejoin="round" stroke-linecap="round" fill="#FFA45B">
+    <path d="M112 68 L128 18 L144 68 Z"/>
+    <path d="M112 68 L128 18 L144 68 Z" transform="rotate(45 128 128)"/>
+    <path d="M112 68 L128 18 L144 68 Z" transform="rotate(90 128 128)"/>
+    <path d="M112 68 L128 18 L144 68 Z" transform="rotate(135 128 128)"/>
+    <path d="M112 68 L128 18 L144 68 Z" transform="rotate(180 128 128)"/>
+    <path d="M112 68 L128 18 L144 68 Z" transform="rotate(225 128 128)"/>
+    <path d="M112 68 L128 18 L144 68 Z" transform="rotate(270 128 128)"/>
+    <path d="M112 68 L128 18 L144 68 Z" transform="rotate(315 128 128)"/>
+    <circle cx="128" cy="128" r="58" fill="#FFD93D"/>
+  </g>
+
+  <!-- Face -->
+  <ellipse cx="100" cy="126" rx="10" ry="6" fill="#FF6B6B" fill-opacity="0.45"/>
+  <ellipse cx="156" cy="126" rx="10" ry="6" fill="#FF6B6B" fill-opacity="0.45"/>
+  <ellipse cx="109" cy="112" rx="7" ry="9" fill="#4A3728"/>
+  <ellipse cx="147" cy="112" rx="7" ry="9" fill="#4A3728"/>
+  <circle cx="107" cy="109" r="2.5" fill="#FFFFFF"/>
+  <circle cx="145" cy="109" r="2.5" fill="#FFFFFF"/>
+  <path d="M110 138 Q128 156 146 138" fill="none" stroke="#4A3728" stroke-width="8" stroke-linecap="round"/>
+</svg>

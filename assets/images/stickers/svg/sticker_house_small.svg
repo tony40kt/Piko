@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- White sticker outer border -->
+  <g stroke="#FFFFFF" stroke-width="22" stroke-linejoin="round" stroke-linecap="round" fill="#FFFFFF">
+    <rect x="168" y="56" width="28" height="64" rx="8"/>
+    <path d="M40 132 L128 48 L216 132 Z"/>
+    <rect x="62" y="126" width="132" height="96" rx="12"/>
+  </g>
+
+  <!-- Main house shapes with #4A3728 10px outline -->
+  <g stroke="#4A3728" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Chimney -->
+    <rect x="168" y="56" width="28" height="64" rx="8" fill="#E0AE79"/>
+    <path d="M168 72 L196 72" fill="none" stroke-width="6"/>
+    <path d="M168 90 L196 90" fill="none" stroke-width="6"/>
+
+    <!-- Roof -->
+    <path d="M40 132 L128 48 L216 132 Z" fill="#FF6B6B"/>
+
+    <!-- House body -->
+    <rect x="62" y="126" width="132" height="96" rx="12" fill="#FFF8E7"/>
+
+    <!-- Door -->
+    <rect x="112" y="166" width="36" height="56" rx="8" fill="#E0AE79"/>
+    <path d="M118 186 L142 186" fill="none" stroke-width="5"/>
+    <circle cx="140" cy="198" r="4.5" fill="#4A3728" stroke="none"/>
+
+    <!-- Left window -->
+    <rect x="76" y="146" width="30" height="30" rx="7" fill="#FFD93D" stroke-width="8"/>
+    <path d="M91 148 L91 174 M78 161 L104 161" fill="none" stroke-width="4"/>
+
+    <!-- Right window -->
+    <rect x="150" y="146" width="30" height="30" rx="7" fill="#FFD93D" stroke-width="8"/>
+    <path d="M165 148 L165 174 M152 161 L178 161" fill="none" stroke-width="4"/>
+  </g>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 500" width="1024" height="500">
+<defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8FD8F2"/><stop offset="1" stop-color="#DFF6FF"/></linearGradient></defs>
+<rect width="1024" height="500" fill="url(#s)"/>
+<circle cx="120" cy="96" r="46" fill="#FFD93D"/>
+<ellipse cx="760" cy="104" rx="78" ry="40" fill="#FFFFFF" opacity="0.95"/>
+<ellipse cx="840" cy="90" rx="54" ry="32" fill="#FFFFFF" opacity="0.95"/>
+<path d="M0 380c150-58 280-38 404-2 132 38 292 28 620-44v166H0z" fill="#8ED9A8"/>
+<path d="M0 432c168-40 316-16 462 14 126 26 296 14 562-28v82H0z" fill="#6BCB77"/>
+<g transform="translate(230,286)">
+  <ellipse cx="0" cy="82" rx="92" ry="58" fill="#FFFFFF" stroke="#4A3728" stroke-width="14"/>
+  <ellipse cx="-56" cy="46" rx="24" ry="30" transform="rotate(-16 -56 46)" fill="#FFFFFF" stroke="#4A3728" stroke-width="11"/>
+  <ellipse cx="56" cy="46" rx="24" ry="30" transform="rotate(16 56 46)" fill="#FFFFFF" stroke="#4A3728" stroke-width="11"/>
+  <ellipse cx="-62" cy="-84" rx="16" ry="40" transform="rotate(-12 -62 -84)" fill="#FFFFFF" stroke="#4A3728" stroke-width="11"/>
+  <ellipse cx="62" cy="-84" rx="16" ry="40" transform="rotate(12 62 -84)" fill="#FFFFFF" stroke="#4A3728" stroke-width="11"/>
+  <ellipse cx="0" cy="-38" rx="68" ry="62" fill="#FFFFFF" stroke="#4A3728" stroke-width="14"/>
+  <circle cx="-23" cy="-44" r="8" fill="#4A3728"/><circle cx="23" cy="-44" r="8" fill="#4A3728"/>
+  <path d="M-10 -20 q10 12 20 0" stroke="#4A3728" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <circle cx="-43" cy="-16" r="10" fill="#FFB3C1" opacity="0.9"/><circle cx="43" cy="-16" r="10" fill="#FFB3C1" opacity="0.9"/>
+</g>
+<g font-family="Microsoft JhengHei, PingFang TC, Noto Sans CJK TC, sans-serif" fill="#4A3728">
+  <text x="430" y="170" font-size="76" font-weight="700">奇妙貼貼島</text>
+  <text x="434" y="232" font-size="34" font-weight="500" fill="#5B4636">答題賺幣・佈置大屋</text>
+  <text x="434" y="280" font-size="34" font-weight="500" fill="#5B4636">親子同樂・邊玩邊學</text>
+  <rect x="434" y="308" width="300" height="68" rx="34" fill="#FF6B6B"/>
+  <text x="470" y="355" font-size="32" font-weight="700" fill="#FFFFFF">2–6 歲幼兒學習</text>
+</g>
+<g transform="translate(900,150)">
+  <circle r="42" fill="#FFD93D" stroke="#4A3728" stroke-width="9"/>
+  <path d="M0 -20 l8 17 19 3 -14 13 4 19 -17 -9 -17 9 4 -19 -14 -13 19 -3z" fill="#FFF3B0" stroke="#4A3728" stroke-width="5"/>
+</g>
+<g transform="translate(846,300) rotate(-12)">
+  <rect x="-34" y="-30" width="68" height="60" rx="14" fill="#FFA45B" stroke="#4A3728" stroke-width="8"/>
+  <rect x="-20" y="-14" width="40" height="10" rx="5" fill="#FFF8E7"/>
+</g>
+</svg>

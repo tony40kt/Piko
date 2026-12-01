@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- White sticker outer border -->
+  <g fill="#FFFFFF" stroke="#FFFFFF" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M 48 182 L 40 94 L 88 128 L 128 68 L 168 128 L 216 94 L 208 182 Z"/>
+    <rect x="44" y="178" width="168" height="26" rx="12"/>
+    <circle cx="40" cy="86" r="10"/>
+    <circle cx="128" cy="60" r="12"/>
+    <circle cx="216" cy="86" r="10"/>
+  </g>
+
+  <!-- Crown body -->
+  <path d="M 48 182 L 40 94 L 88 128 L 128 68 L 168 128 L 216 94 L 208 182 Z" fill="#FFD93D" stroke="#4A3728" stroke-width="10" stroke-linejoin="round"/>
+
+  <!-- Crown base band -->
+  <rect x="44" y="178" width="168" height="26" rx="12" fill="#FFA45B" stroke="#4A3728" stroke-width="10"/>
+
+  <!-- Top pearls -->
+  <circle cx="40" cy="86" r="10" fill="#FFD93D" stroke="#4A3728" stroke-width="8"/>
+  <circle cx="128" cy="60" r="12" fill="#FFD93D" stroke="#4A3728" stroke-width="8"/>
+  <circle cx="216" cy="86" r="10" fill="#FFD93D" stroke="#4A3728" stroke-width="8"/>
+
+  <!-- Center & side gems -->
+  <polygon points="128,126 142,146 128,166 114,146" fill="#FF6B6B" stroke="#4A3728" stroke-width="7" stroke-linejoin="round"/>
+  <circle cx="84" cy="154" r="9" fill="#4D96FF" stroke="#4A3728" stroke-width="6"/>
+  <circle cx="172" cy="154" r="9" fill="#B197FC" stroke="#4A3728" stroke-width="6"/>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <clipPath id="ballClip">
+      <circle cx="128" cy="128" r="92"/>
+    </clipPath>
+  </defs>
+
+  <!-- White sticker outer border -->
+  <circle cx="128" cy="128" r="92" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="22"/>
+
+  <!-- Ball fill + curved stripes -->
+  <g clip-path="url(#ballClip)">
+    <rect x="0" y="0" width="256" height="256" fill="#FFF8E7"/>
+    <path d="M10 58 Q128 32 246 58 L246 96 Q128 70 10 96 Z" fill="#FF6B6B"/>
+    <path d="M10 110 Q128 84 246 110 L246 148 Q128 122 10 148 Z" fill="#FFD93D"/>
+    <path d="M10 162 Q128 136 246 162 L246 200 Q128 174 10 200 Z" fill="#6BCB77"/>
+    <!-- Glossy shine -->
+    <path d="M70 82 Q86 62 108 54" fill="none" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round" opacity="0.55"/>
+    <path d="M74 100 Q84 88 96 82" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" opacity="0.35"/>
+  </g>
+
+  <!-- Outline -->
+  <circle cx="128" cy="128" r="92" fill="none" stroke="#4A3728" stroke-width="10"/>
+</svg>

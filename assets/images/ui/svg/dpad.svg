@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- White outer halo -->
+  <circle cx="128" cy="128" r="112" fill="#FFFFFF"/>
+
+  <!-- Main circular D-Pad base -->
+  <circle cx="128" cy="128" r="102" fill="#FFF8E7" stroke="#4A3728" stroke-width="10"/>
+
+  <!-- Inner D-Pad cross plate -->
+  <path d="M104 42 H152 V104 H214 V152 H152 V214 H104 V152 H42 V104 H104 Z" fill="#FFA45B" stroke="#4A3728" stroke-width="10" stroke-linejoin="round"/>
+
+  <!-- Center circle -->
+  <circle cx="128" cy="128" r="22" fill="#FFD93D" stroke="#4A3728" stroke-width="8"/>
+
+  <!-- 4 Directional Arrows (Up, Down, Left, Right) -->
+  <g fill="#FFF8E7" stroke="#4A3728" stroke-width="6" stroke-linejoin="round">
+    <!-- Up -->
+    <polygon points="128,58 112,82 144,82"/>
+    <!-- Down -->
+    <polygon points="128,198 112,174 144,174"/>
+    <!-- Left -->
+    <polygon points="58,128 82,112 82,144"/>
+    <!-- Right -->
+    <polygon points="198,128 174,112 174,144"/>
+  </g>
+</svg>

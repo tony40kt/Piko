@@ -1,77 +1,148 @@
 import 'package:flutter/material.dart';
 
 import 'core/l10n/app_localizations.dart';
+import 'core/subscription/subscription_manager.dart';
+import 'features/island/island_screen.dart';
 import 'features/profile/profile_controller.dart';
 import 'features/profile/profile_screens.dart';
+import 'features/quiz/quiz_controller.dart';
 
-/// 應用程式根元件，設定多語系與首頁。
-class PikoApp extends StatelessWidget {
-  const PikoApp({super.key, required this.controller});
+/// 應用程式根元件。
+///
+/// 同時監聽系統低記憶體事件（[WidgetsBindingObserver.didHaveMemoryPressure]），
+/// 在記憶體吃緊時釋放「可重新取得」的非必要暫存，避免 App 被系統回收。
+class PikoApp extends StatefulWidget {
+  const PikoApp({
+    super.key,
+    required this.controller,
+    required this.quizController,
+    required this.subscription,
+  });
 
-  /// 個人檔案控制器
   final ProfileController controller;
+  final QuizController quizController;
+  final SubscriptionManager subscription;
+
+  @override
+  State<PikoApp> createState() => _PikoAppState();
+}
+
+class _PikoAppState extends State<PikoApp> with WidgetsBindingObserver {
+  @override
+  void initState() {
+    super.initState();
+    WidgetsBinding.instance.addObserver(this);
+  }
+
+  @override
+  void dispose() {
+    WidgetsBinding.instance.removeObserver(this);
+    super.dispose();
+  }
+
+  @override
+  void didHaveMemoryPressure() {
+    // 低記憶體時釋放「非必要、可重新取得」的暫存：
+    // 1. Flutter 已解碼的圖片快取。
+    // 2. 語系字典快取（下次需要文字時會重新由 assets 讀取）。
+    final imageCache = PaintingBinding.instance.imageCache;
+    imageCache.clear();
+    imageCache.clearLiveImages();
+    AppLocalizations.clearCache();
+  }
 
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      // 依裝置語系產生應用程式標題
+      debugShowCheckedModeBanner: false,
       onGenerateTitle: (context) => AppLocalizations.of(context).appTitle,
-      // 本地化代理（含 flutter_localizations）
       localizationsDelegates: AppLocalizations.localizationsDelegates,
-      // 支援語系：英文、繁體中文、簡體中文
       supportedLocales: AppLocalizations.supportedLocales,
-      // 啟動時依帳戶數量決定首個畫面
-      home: StartupGate(controller: controller),
+      home: StartupGate(
+        controller: widget.controller,
+        quizController: widget.quizController,
+        subscription: widget.subscription,
+      ),
     );
   }
 }
 
-/// 啟動導流：0 個帳戶建立、1 個直達主頁、2 個以上選擇帳戶。
+/// 啟動導流頁：
+/// - 0 個帳戶：建立個人檔案
+/// - 1 個帳戶：直接進貼貼島
+/// - 2 個以上：顯示帳戶選擇
 class StartupGate extends StatefulWidget {
-  const StartupGate({super.key, required this.controller});
+  const StartupGate({
+    super.key,
+    required this.controller,
+    required this.quizController,
+    required this.subscription,
+  });
 
   final ProfileController controller;
+  final QuizController quizController;
+  final SubscriptionManager subscription;
 
   @override
   State<StartupGate> createState() => _StartupGateState();
 }
 
 class _StartupGateState extends State<StartupGate> {
-  /// 目前已選定（或剛建立）的個人檔案
-  ChildProfile? _selected;
+  ChildProfile? _selectedProfile;
+  bool _creatingProfile = false;
 
-  /// 是否正在從選擇畫面新增帳戶
-  bool _adding = false;
+  void _switchProfile() {
+    setState(() => _selectedProfile = null);
+  }
+
+  Widget _island(ChildProfile profile) {
+    return IslandScreen(
+      profile: profile,
+      profileController: widget.controller,
+      quizController: widget.quizController,
+      subscription: widget.subscription,
+      onSwitchProfile: _switchProfile,
+    );
+  }
 
   @override
   Widget build(BuildContext context) {
-    final controller = widget.controller;
-    // 監聽控制器，帳戶變動時重新判斷畫面
-    return ListenableBuilder(
-      listenable: controller,
+    return AnimatedBuilder(
+      animation: widget.controller,
       builder: (context, _) {
-        // 已選定帳戶：進入主頁
-        if (_selected != null) return HomeScreen(profile: _selected!);
-        // 0 個帳戶（或正在新增）：顯示建立個人檔案畫面
-        if (controller.profileCount == 0 || _adding) {
+        final controller = widget.controller;
+        final selected = _selectedProfile;
+
+        if (selected != null) {
+          return _island(selected);
+        }
+
+        if (controller.profileCount == 0 || _creatingProfile) {
           return CreateProfileScreen(
             controller: controller,
-            // 建立完成後直接進入主頁
-            onCreated: (p) => setState(() {
-              _adding = false;
-              _selected = p;
-            }),
+            subscription: widget.subscription,
+            onCreated: (profile) {
+              setState(() {
+                _creatingProfile = false;
+                _selectedProfile = profile;
+              });
+            },
           );
         }
-        // 1 個帳戶：跳過選擇，直達主頁
+
         if (controller.profileCount == 1) {
-          return HomeScreen(profile: controller.profiles.first);
+          return _island(controller.profiles.first);
         }
-        // 2 個以上帳戶：顯示帳戶選擇畫面
+
         return ProfileSelectionScreen(
           profiles: controller.profiles,
-          onSelected: (p) => setState(() => _selected = p),
-          onAddProfile: () => setState(() => _adding = true),
+          subscription: widget.subscription,
+          onSelected: (profile) {
+            setState(() => _selectedProfile = profile);
+          },
+          onAddProfile: () {
+            setState(() => _creatingProfile = true);
+          },
         );
       },
     );

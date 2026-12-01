@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- White sticker outer border -->
+  <g stroke="#FFFFFF" stroke-width="22" stroke-linejoin="round" stroke-linecap="round" fill="#FFFFFF">
+    <path d="M56 176 C40 156 42 120 62 96 C82 70 116 58 148 64 C178 68 202 88 214 114 C224 136 216 156 198 164 C182 170 162 164 148 158 C134 184 106 198 80 194 C68 192 60 184 56 176 Z"/>
+  </g>
+
+  <!-- Main conch shell shapes with #4A3728 10px outline -->
+  <g stroke="#4A3728" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Outer shell body -->
+    <path d="M56 176 C40 156 42 120 62 96 C82 70 116 58 148 64 C178 68 202 88 214 114 C224 136 216 156 198 164 C182 170 162 164 148 158 C134 184 106 198 80 194 C68 192 60 184 56 176 Z" fill="#FFB5A7"/>
+
+    <!-- Spiral tip -->
+    <path d="M168 88 C192 92 212 108 214 128 C216 146 200 160 180 158 C164 156 156 142 162 128" fill="#FFD6CC" stroke-width="8"/>
+    <path d="M174 114 C186 114 194 124 190 134 C186 142 176 142 172 136" fill="none" stroke-width="7"/>
+
+    <!-- Shell ridge -->
+    <path d="M126 64 C144 88 150 122 144 158" fill="none" stroke-width="7"/>
+    <path d="M90 74 C106 100 110 136 104 188" fill="none" stroke-width="7"/>
+  </g>
+
+  <!-- Shell highlight -->
+  <path d="M70 112 Q82 88 108 82" fill="none" stroke="#FFF8E7" stroke-width="7" stroke-linecap="round" opacity="0.85"/>
+
+  <!-- Cute face -->
+  <circle cx="80" cy="136" r="6" fill="#4A3728"/>
+  <circle cx="116" cy="136" r="6" fill="#4A3728"/>
+  <circle cx="78" cy="134" r="2" fill="#FFFFFF"/>
+  <circle cx="114" cy="134" r="2" fill="#FFFFFF"/>
+  <ellipse cx="68" cy="148" rx="8" ry="5" fill="#FF6B6B" fill-opacity="0.5"/>
+  <ellipse cx="128" cy="148" rx="8" ry="5" fill="#FF6B6B" fill-opacity="0.5"/>
+  <path d="M90 148 Q98 156 106 148" fill="none" stroke="#4A3728" stroke-width="5.5" stroke-linecap="round"/>
+</svg>

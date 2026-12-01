@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- White sticker outer border -->
+  <polygon fill="#FFFFFF" stroke="#FFFFFF" stroke-width="22" stroke-linejoin="round" points="128,36 156.2,89.2 215.5,99.6 173.6,142.8 182.1,202.4 128,176 73.9,202.4 82.4,142.8 40.5,99.6 99.8,89.2"/>
+
+  <!-- Starfish body -->
+  <polygon fill="#FFA45B" stroke="#4A3728" stroke-width="10" stroke-linejoin="round" points="128,36 156.2,89.2 215.5,99.6 173.6,142.8 182.1,202.4 128,176 73.9,202.4 82.4,142.8 40.5,99.6 99.8,89.2"/>
+
+  <!-- Spots -->
+  <g fill="#FFD93D">
+    <circle cx="128" cy="72" r="5"/>
+    <circle cx="198" cy="106" r="5"/>
+    <circle cx="170" cy="186" r="5"/>
+    <circle cx="86" cy="186" r="5"/>
+    <circle cx="58" cy="106" r="5"/>
+  </g>
+
+  <!-- Face -->
+  <ellipse cx="112" cy="128" rx="6" ry="8" fill="#4A3728"/>
+  <ellipse cx="144" cy="128" rx="6" ry="8" fill="#4A3728"/>
+  <circle cx="110" cy="125" r="2.2" fill="#FFFFFF"/>
+  <circle cx="142" cy="125" r="2.2" fill="#FFFFFF"/>
+  <ellipse cx="103" cy="140" rx="7" ry="4.5" fill="#FF6B6B" fill-opacity="0.5"/>
+  <ellipse cx="153" cy="140" rx="7" ry="4.5" fill="#FF6B6B" fill-opacity="0.5"/>
+  <path d="M119 138 Q128 146 137 138" fill="none" stroke="#4A3728" stroke-width="6" stroke-linecap="round"/>
+</svg>

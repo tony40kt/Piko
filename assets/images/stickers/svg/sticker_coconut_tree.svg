@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- White sticker outer border -->
+  <g stroke="#FFFFFF" stroke-width="22" stroke-linejoin="round" stroke-linecap="round" fill="#FFFFFF">
+    <path d="M108 240 C102 196 108 152 118 116 L146 118 C138 156 136 196 146 240 Z"/>
+    <path d="M132 112 C104 78 78 56 52 44 C72 74 100 98 132 112 Z"/>
+    <path d="M132 112 C160 82 186 60 212 52 C196 82 166 100 132 112 Z"/>
+    <path d="M132 112 C126 84 134 50 150 26 C158 56 150 88 132 112 Z"/>
+    <path d="M132 112 C104 92 70 88 24 96 C66 112 102 118 132 112 Z"/>
+    <path d="M132 112 C164 98 202 96 238 104 C200 120 160 120 132 112 Z"/>
+    <path d="M132 112 C108 118 70 128 40 142 C74 148 110 130 132 112 Z"/>
+    <path d="M132 112 C158 118 196 128 226 142 C192 148 156 130 132 112 Z"/>
+    <circle cx="102" cy="136" r="13"/>
+    <circle cx="146" cy="152" r="11"/>
+  </g>
+
+  <!-- Main tree shapes with #4A3728 10px outline -->
+  <g stroke="#4A3728" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Trunk -->
+    <path d="M108 240 C102 196 108 152 118 116 L146 118 C138 156 136 196 146 240 Z" fill="#E0AE79"/>
+    <path d="M112 146 Q127 151 138 146" fill="none" stroke-width="6"/>
+    <path d="M110 174 Q126 180 138 174" fill="none" stroke-width="6"/>
+    <path d="M109 202 Q126 208 140 202" fill="none" stroke-width="6"/>
+    <path d="M109 226 Q126 232 142 226" fill="none" stroke-width="6"/>
+
+    <!-- Back fronds -->
+    <path d="M132 112 C104 78 78 56 52 44 C72 74 100 98 132 112 Z" fill="#4FA05B"/>
+    <path d="M132 112 C160 82 186 60 212 52 C196 82 166 100 132 112 Z" fill="#4FA05B"/>
+    <path d="M132 112 C126 84 134 50 150 26 C158 56 150 88 132 112 Z" fill="#6BCB77"/>
+
+    <!-- Crown hub: every frond root meets here, at the top of the trunk -->
+    <circle cx="132" cy="112" r="16" fill="#5CBB68"/>
+
+    <!-- Front fronds -->
+    <path d="M132 112 C104 92 70 88 24 96 C66 112 102 118 132 112 Z" fill="#6BCB77"/>
+    <path d="M132 112 C164 98 202 96 238 104 C200 120 160 120 132 112 Z" fill="#6BCB77"/>
+    <path d="M132 112 C108 118 70 128 40 142 C74 148 110 130 132 112 Z" fill="#6BCB77"/>
+    <path d="M132 112 C158 118 196 128 226 142 C192 148 156 130 132 112 Z" fill="#6BCB77"/>
+
+    <!-- Coconuts: different sizes, staggered heights -->
+    <circle cx="102" cy="136" r="13" fill="#B07A4E"/>
+    <circle cx="146" cy="152" r="11" fill="#9A643B"/>
+  </g>
+
+  <!-- Coconut highlights -->
+  <g fill="#E0AE79">
+    <circle cx="97" cy="131" r="3.5"/>
+    <circle cx="142" cy="148" r="3"/>
+  </g>
+</svg>

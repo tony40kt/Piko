@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- White sticker outer border -->
+  <polygon points="128,40 188,112 128,216 68,112" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="22" stroke-linejoin="round"/>
+
+  <!-- Main gem -->
+  <polygon points="128,40 188,112 128,216 68,112" fill="#B197FC" stroke="#4A3728" stroke-width="10" stroke-linejoin="round"/>
+
+  <!-- Girdle facet -->
+  <path d="M 100 112 L 156 112" stroke="#4A3728" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- Shine -->
+  <ellipse cx="104" cy="78" rx="10" ry="16" fill="#FFFFFF" opacity="0.6" transform="rotate(-35 104 78)"/>
+
+  <!-- Sparkle -->
+  <path d="M 196 46 L 200 56 L 196 66 L 192 56 Z" fill="#FFD93D" stroke="#FFA45B" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- Face -->
+  <ellipse cx="116" cy="128" rx="6" ry="8" fill="#4A3728"/>
+  <ellipse cx="140" cy="128" rx="6" ry="8" fill="#4A3728"/>
+  <circle cx="114" cy="125" r="2.2" fill="#FFFFFF"/>
+  <circle cx="138" cy="125" r="2.2" fill="#FFFFFF"/>
+  <ellipse cx="106" cy="140" rx="7" ry="4.5" fill="#FF6B6B" fill-opacity="0.5"/>
+  <ellipse cx="150" cy="140" rx="7" ry="4.5" fill="#FF6B6B" fill-opacity="0.5"/>
+  <path d="M121 138 Q128 148 135 138" fill="none" stroke="#4A3728" stroke-width="6" stroke-linecap="round"/>
+</svg>

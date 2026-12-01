@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- White outer halo -->
+  <circle cx="128" cy="128" r="112" fill="#FFFFFF"/>
+
+  <!-- Gem -->
+  <polygon points="128,52 184,128 128,204 72,128" fill="#B197FC" stroke="#4A3728" stroke-width="10" stroke-linejoin="round"/>
+
+  <!-- Girdle facet -->
+  <path d="M 104 128 L 152 128" stroke="#4A3728" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- Shine -->
+  <ellipse cx="104" cy="96" rx="10" ry="16" fill="#FFFFFF" opacity="0.6" transform="rotate(-32 104 96)"/>
+</svg>

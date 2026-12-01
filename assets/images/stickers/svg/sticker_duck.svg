@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- White sticker outer border -->
+  <g stroke="#FFFFFF" stroke-width="22" stroke-linejoin="round" stroke-linecap="round" fill="#FFFFFF">
+    <path d="M58 142 C36 134 28 108 44 102 C50 122 62 134 80 140 Z"/>
+    <ellipse cx="92" cy="206" rx="17" ry="10"/>
+    <ellipse cx="146" cy="206" rx="17" ry="10"/>
+    <path d="M156 62 C176 62 190 78 190 98 C190 106 188 112 184 118 C190 130 193 141 191 153 C187 185 160 202 124 202 C86 202 58 180 58 150 C58 120 82 100 108 94 C114 76 132 62 156 62 Z"/>
+    <path d="M186 92 C204 88 216 96 214 106 C212 114 198 118 186 114 Z"/>
+  </g>
+
+  <!-- Main duck shapes with #4A3728 10px outline -->
+  <g stroke="#4A3728" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M58 142 C36 134 28 108 44 102 C50 122 62 134 80 140 Z" fill="#FFD93D"/>
+
+    <ellipse cx="92" cy="206" rx="17" ry="10" fill="#FFA45B"/>
+    <ellipse cx="146" cy="206" rx="17" ry="10" fill="#FFA45B"/>
+
+    <path d="M156 62 C176 62 190 78 190 98 C190 106 188 112 184 118 C190 130 193 141 191 153 C187 185 160 202 124 202 C86 202 58 180 58 150 C58 120 82 100 108 94 C114 76 132 62 156 62 Z" fill="#FFD93D"/>
+
+    <path d="M104 140 C122 132 148 138 157 154 C162 168 148 178 128 177 C110 176 98 158 104 140 Z" fill="#FFA45B" stroke-width="8"/>
+    <path d="M110 156 Q126 150 142 158" fill="none" stroke-width="6" stroke-linecap="round"/>
+    <path d="M115 167 Q128 162 139 168" fill="none" stroke-width="6" stroke-linecap="round"/>
+
+    <path d="M186 92 C204 88 216 96 214 106 C212 114 198 118 186 114 Z" fill="#FFA45B"/>
+    <path d="M188 102 L208 102" fill="none" stroke-width="5"/>
+  </g>
+
+  <circle cx="170" cy="88" r="7" fill="#4A3728"/>
+  <circle cx="167.5" cy="85.5" r="2.5" fill="#FFFFFF"/>
+  <ellipse cx="152" cy="110" rx="9" ry="5.5" fill="#FF6B6B" fill-opacity="0.5"/>
+</svg>

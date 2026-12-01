@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- White sticker outer border -->
+  <g fill="#FFFFFF" stroke="#FFFFFF" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <circle cx="88" cy="78" r="24"/>
+    <circle cx="168" cy="78" r="24"/>
+    <ellipse cx="128" cy="144" rx="74" ry="58"/>
+    <ellipse cx="76" cy="192" rx="22" ry="14"/>
+    <ellipse cx="180" cy="192" rx="22" ry="14"/>
+  </g>
+
+  <!-- Feet -->
+  <ellipse cx="76" cy="192" rx="22" ry="14" fill="#4FA05B" stroke="#4A3728" stroke-width="10" stroke-linejoin="round"/>
+  <ellipse cx="180" cy="192" rx="22" ry="14" fill="#4FA05B" stroke="#4A3728" stroke-width="10" stroke-linejoin="round"/>
+
+  <!-- Body / Head -->
+  <ellipse cx="128" cy="144" rx="74" ry="58" fill="#6BCB77" stroke="#4A3728" stroke-width="10"/>
+
+  <!-- Belly -->
+  <ellipse cx="128" cy="164" rx="46" ry="30" fill="#FFF8E7"/>
+
+  <!-- Eye bumps -->
+  <circle cx="88" cy="78" r="24" fill="#6BCB77" stroke="#4A3728" stroke-width="10"/>
+  <circle cx="168" cy="78" r="24" fill="#6BCB77" stroke="#4A3728" stroke-width="10"/>
+
+  <!-- Eyes -->
+  <circle cx="88" cy="78" r="14" fill="#FFFFFF"/>
+  <circle cx="168" cy="78" r="14" fill="#FFFFFF"/>
+  <circle cx="90" cy="78" r="7" fill="#4A3728"/>
+  <circle cx="170" cy="78" r="7" fill="#4A3728"/>
+  <circle cx="87" cy="75" r="2.5" fill="#FFFFFF"/>
+  <circle cx="167" cy="75" r="2.5" fill="#FFFFFF"/>
+
+  <!-- Cheeks & Smile -->
+  <ellipse cx="76" cy="126" rx="10" ry="6" fill="#FF6B6B" fill-opacity="0.5"/>
+  <ellipse cx="180" cy="126" rx="10" ry="6" fill="#FF6B6B" fill-opacity="0.5"/>
+  <path d="M 104 124 Q 128 142 152 124" fill="none" stroke="#4A3728" stroke-width="8" stroke-linecap="round"/>
+</svg>

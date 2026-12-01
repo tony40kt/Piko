@@ -1,0 +1,46 @@
+# Codemagic CI/CD — Piko（奇妙貼貼島）
+# 使用前：在 Codemagic > Teams > Integrations 加入 App Store Connect API Key，命名為 PikoAppStoreConnect
+workflows:
+  ios-release:
+    name: Piko iOS Release
+    max_build_duration: 60
+    instance_type: mac_mini_m2
+    integrations:
+      app_store_connect: PikoAppStoreConnect
+    environment:
+      flutter: stable
+      xcode: latest
+      cocoapods: default
+      ios_signing:
+        distribution_type: app_store
+        bundle_identifier: com.tony40kt.piko
+      vars:
+        BUNDLE_ID: "com.tony40kt.piko"
+    cache:
+      cache_paths:
+        - $HOME/.pub-cache
+    scripts:
+      - name: Set up code signing
+        script: |
+          xcode-project use-profiles
+      - name: Get Flutter packages
+        script: |
+          flutter packages pub get
+      - name: Analyze
+        script: |
+          flutter analyze
+      - name: Unit and widget tests
+        script: |
+          flutter test
+      - name: Build IPA
+        script: |
+          flutter build ipa --release \
+            --export-options-plist=$HOME/export_options.plist
+    artifacts:
+      - build/ios/ipa/*.ipa
+      - build/ios/archive/*.xcarchive
+      - /tmp/xcodebuild_logs/*.log
+    publishing:
+      app_store_connect:
+        auth: integration
+        submit_to_testflight: true

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- White sticker outer border -->
+  <g stroke="#FFFFFF" stroke-width="22" stroke-linejoin="round" stroke-linecap="round" fill="#FFFFFF">
+    <path d="M128 214 C118 224 138 230 126 240" fill="none" stroke-width="16"/>
+    <path d="M128 30 C178 30 208 66 208 108 C208 148 178 176 148 188 C140 192 132 196 128 202 C124 196 116 192 108 188 C78 176 48 148 48 108 C48 66 78 30 128 30 Z"/>
+    <path d="M120 202 L136 202 L132 214 L124 214 Z"/>
+  </g>
+
+  <!-- Main balloon shapes with #4A3728 10px outline -->
+  <g stroke="#4A3728" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M128 30 C178 30 208 66 208 108 C208 148 178 176 148 188 C140 192 132 196 128 202 C124 196 116 192 108 188 C78 176 48 148 48 108 C48 66 78 30 128 30 Z" fill="#FF6B6B"/>
+    <path d="M120 202 L136 202 L132 214 L124 214 Z" fill="#FF6B6B" stroke-width="8"/>
+
+    <path d="M128 214 C118 224 138 230 126 240" fill="none" stroke-width="6"/>
+
+    <!-- Glossy highlights -->
+    <path d="M96 62 Q86 84 88 108" fill="none" stroke="#FFF8E7" stroke-width="9" stroke-linecap="round" opacity="0.5"/>
+    <path d="M112 52 Q104 64 102 78" fill="none" stroke="#FFF8E7" stroke-width="7" stroke-linecap="round" opacity="0.4"/>
+  </g>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- White sticker outer border -->
+  <g fill="#FFFFFF" stroke="#FFFFFF" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <circle cx="128" cy="90" r="46"/>
+    <path d="M 128 208 L 70 142 Q 82 126 96 142 Q 108 126 122 142 Q 136 126 150 142 Q 162 126 176 142 L 186 142 Z"/>
+  </g>
+
+  <!-- Scallop shell -->
+  <g fill="#B197FC" stroke="#4A3728" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M 128 208 L 70 142 Q 82 126 96 142 Q 108 126 122 142 Q 136 126 150 142 Q 162 126 176 142 L 186 142 Z"/>
+  </g>
+
+  <!-- Shell ridges -->
+  <g stroke="#8E7BDB" stroke-width="6" stroke-linecap="round" fill="none">
+    <path d="M 128 204 L 128 144"/>
+    <path d="M 128 204 L 102 146"/>
+    <path d="M 128 204 L 154 146"/>
+  </g>
+
+  <!-- Pearl -->
+  <circle cx="128" cy="90" r="46" fill="#FFF8E7" stroke="#4A3728" stroke-width="10"/>
+  <ellipse cx="111" cy="72" rx="13" ry="21" fill="#FFFFFF" opacity="0.9" transform="rotate(-24 111 72)"/>
+
+  <!-- Face -->
+  <ellipse cx="112" cy="92" rx="6" ry="8" fill="#4A3728"/>
+  <ellipse cx="144" cy="92" rx="6" ry="8" fill="#4A3728"/>
+  <circle cx="110" cy="89" r="2.2" fill="#FFFFFF"/>
+  <circle cx="142" cy="89" r="2.2" fill="#FFFFFF"/>
+  <ellipse cx="103" cy="104" rx="7" ry="4.5" fill="#FF6B6B" fill-opacity="0.5"/>
+  <ellipse cx="153" cy="104" rx="7" ry="4.5" fill="#FF6B6B" fill-opacity="0.5"/>
+  <path d="M119 102 Q128 110 137 102" fill="none" stroke="#4A3728" stroke-width="6" stroke-linecap="round"/>
+</svg>

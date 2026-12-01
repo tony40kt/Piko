@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- White sticker outer border -->
+  <g stroke="#FFFFFF" stroke-width="22" stroke-linejoin="round" stroke-linecap="round" fill="#FFFFFF">
+    <path d="M128 46 L149 103 L210 105 L162 143 L179 202 L128 168 L77 202 L94 143 L46 105 L107 103 Z"/>
+  </g>
+
+  <!-- Main star shape with #4A3728 10px outline -->
+  <path d="M128 46 L149 103 L210 105 L162 143 L179 202 L128 168 L77 202 L94 143 L46 105 L107 103 Z" fill="#FFD93D" stroke="#4A3728" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+
+  <!-- Face -->
+  <ellipse cx="112" cy="130" rx="7" ry="9" fill="#4A3728"/>
+  <ellipse cx="144" cy="130" rx="7" ry="9" fill="#4A3728"/>
+  <circle cx="110" cy="127" r="2.5" fill="#FFFFFF"/>
+  <circle cx="142" cy="127" r="2.5" fill="#FFFFFF"/>
+  <ellipse cx="102" cy="142" rx="8" ry="5" fill="#FF6B6B" fill-opacity="0.5"/>
+  <ellipse cx="154" cy="142" rx="8" ry="5" fill="#FF6B6B" fill-opacity="0.5"/>
+  <path d="M116 146 Q128 160 140 146" fill="none" stroke="#4A3728" stroke-width="7" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- White sticker outer border -->
+  <g fill="#FFFFFF" stroke="#FFFFFF" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <polygon points="128,38 194,104 128,176 62,104"/>
+    <path d="M 128 176 Q 112 198 134 218"/>
+  </g>
+
+  <!-- Tail string & bows -->
+  <path d="M 128 176 Q 112 198 134 218" fill="none" stroke="#4A3728" stroke-width="8" stroke-linecap="round"/>
+  <polygon points="108,192 122,198 108,204" fill="#6BCB77" stroke="#4A3728" stroke-width="5" stroke-linejoin="round"/>
+  <polygon points="136,192 122,198 136,204" fill="#6BCB77" stroke="#4A3728" stroke-width="5" stroke-linejoin="round"/>
+
+  <!-- Kite quadrants -->
+  <polygon points="128,38 194,104 128,104" fill="#FFD93D"/>
+  <polygon points="128,38 62,104 128,104" fill="#FF6B6B"/>
+  <polygon points="128,176 62,104 128,104" fill="#4D96FF"/>
+  <polygon points="128,176 194,104 128,104" fill="#6BCB77"/>
+
+  <!-- Kite frame & outline -->
+  <polygon points="128,38 194,104 128,176 62,104" fill="none" stroke="#4A3728" stroke-width="10" stroke-linejoin="round"/>
+  <line x1="128" y1="38" x2="128" y2="176" stroke="#4A3728" stroke-width="7"/>
+  <line x1="62" y1="104" x2="194" y2="104" stroke="#4A3728" stroke-width="7"/>
+
+  <!-- Center cute knot -->
+  <circle cx="128" cy="104" r="10" fill="#FFF8E7" stroke="#4A3728" stroke-width="7"/>
+</svg>

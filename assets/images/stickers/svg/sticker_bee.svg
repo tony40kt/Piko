@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <clipPath id="bee-body"><ellipse cx="128" cy="132" rx="50" ry="58"/></clipPath>
+  </defs>
+
+  <!-- White sticker outer border -->
+  <g fill="#FFFFFF" stroke="#FFFFFF" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <ellipse cx="86" cy="78" rx="22" ry="30" transform="rotate(-22 86 78)"/>
+    <ellipse cx="170" cy="78" rx="22" ry="30" transform="rotate(22 170 78)"/>
+    <ellipse cx="128" cy="132" rx="50" ry="58"/>
+    <path d="M 120 186 L 136 186 L 128 210 Z"/>
+  </g>
+
+  <!-- Wings -->
+  <ellipse cx="86" cy="78" rx="22" ry="30" fill="#FFFFFF" stroke="#4A3728" stroke-width="8" stroke-linejoin="round" transform="rotate(-22 86 78)"/>
+  <ellipse cx="170" cy="78" rx="22" ry="30" fill="#FFFFFF" stroke="#4A3728" stroke-width="8" stroke-linejoin="round" transform="rotate(22 170 78)"/>
+
+  <!-- Body -->
+  <ellipse cx="128" cy="132" rx="50" ry="58" fill="#FFD93D" stroke="#4A3728" stroke-width="10"/>
+
+  <!-- Stripes -->
+  <g clip-path="url(#bee-body)">
+    <rect x="70" y="130" width="116" height="16" fill="#4A3728"/>
+    <rect x="70" y="156" width="116" height="16" fill="#4A3728"/>
+  </g>
+
+  <!-- Stinger -->
+  <path d="M 120 186 L 136 186 L 128 210 Z" fill="#4A3728" stroke="#4A3728" stroke-width="6" stroke-linejoin="round"/>
+
+  <!-- Antennae -->
+  <path d="M 112 80 C 106 60 96 52 90 40" fill="none" stroke="#4A3728" stroke-width="7" stroke-linecap="round"/>
+  <path d="M 144 80 C 150 60 160 52 166 40" fill="none" stroke="#4A3728" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="90" cy="38" r="6" fill="#4A3728"/>
+  <circle cx="166" cy="38" r="6" fill="#4A3728"/>
+
+  <!-- Face -->
+  <ellipse cx="110" cy="100" rx="6" ry="8" fill="#4A3728"/>
+  <ellipse cx="146" cy="100" rx="6" ry="8" fill="#4A3728"/>
+  <circle cx="108" cy="97" r="2.2" fill="#FFFFFF"/>
+  <circle cx="144" cy="97" r="2.2" fill="#FFFFFF"/>
+  <ellipse cx="98" cy="116" rx="7" ry="4.5" fill="#FF6B6B" fill-opacity="0.5"/>
+  <ellipse cx="158" cy="116" rx="7" ry="4.5" fill="#FF6B6B" fill-opacity="0.5"/>
+  <path d="M121 114 Q128 124 135 114" fill="none" stroke="#4A3728" stroke-width="6" stroke-linecap="round"/>
+</svg>

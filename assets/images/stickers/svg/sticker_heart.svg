@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- White sticker outer border -->
+  <g fill="#FFFFFF" stroke="#FFFFFF" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M128 220 C96 200 52 166 52 116 C52 78 72 54 100 54 C112 54 120 62 128 78 C136 62 144 54 156 54 C184 54 204 78 204 116 C204 166 160 200 128 220 Z"/>
+  </g>
+
+  <!-- Main heart with #4A3728 10px outline -->
+  <path d="M128 220 C96 200 52 166 52 116 C52 78 72 54 100 54 C112 54 120 62 128 78 C136 62 144 54 156 54 C184 54 204 78 204 116 C204 166 160 200 128 220 Z" fill="#FF6B6B" stroke="#4A3728" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+
+  <!-- Face -->
+  <ellipse cx="108" cy="122" rx="7" ry="9" fill="#4A3728"/>
+  <ellipse cx="148" cy="122" rx="7" ry="9" fill="#4A3728"/>
+  <circle cx="106" cy="119" r="2.5" fill="#FFFFFF"/>
+  <circle cx="146" cy="119" r="2.5" fill="#FFFFFF"/>
+  <ellipse cx="96" cy="138" rx="9" ry="5.5" fill="#FFA45B" fill-opacity="0.6"/>
+  <ellipse cx="160" cy="138" rx="9" ry="5.5" fill="#FFA45B" fill-opacity="0.6"/>
+  <path d="M114 136 Q128 150 142 136" fill="none" stroke="#4A3728" stroke-width="7" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- White sticker outer border -->
+  <g stroke="#FFFFFF" stroke-width="22" stroke-linejoin="round" stroke-linecap="round" fill="#FFFFFF">
+    <!-- Wagging tail -->
+    <path d="M174 176 C198 168 206 146 194 136 C184 128 174 144 168 162 Z"/>
+    <!-- Body -->
+    <ellipse cx="128" cy="174" rx="48" ry="44"/>
+    <!-- Hind legs (longer, rounded haunches) -->
+    <ellipse cx="78" cy="196" rx="22" ry="34" transform="rotate(-14 78 196)"/>
+    <ellipse cx="178" cy="196" rx="22" ry="34" transform="rotate(14 178 196)"/>
+    <!-- Front legs (shorter, cute paws in front) -->
+    <rect x="94" y="182" width="24" height="44" rx="12"/>
+    <rect x="138" y="182" width="24" height="44" rx="12"/>
+    <!-- Head -->
+    <circle cx="128" cy="90" r="54"/>
+    <!-- Long floppy ears hanging downward -->
+    <ellipse cx="70" cy="108" rx="20" ry="46" transform="rotate(10 70 108)"/>
+    <ellipse cx="186" cy="108" rx="20" ry="46" transform="rotate(-10 186 108)"/>
+  </g>
+
+  <!-- Main puppy shapes with #4A3728 10px outline -->
+  <g stroke="#4A3728" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Tail -->
+    <path d="M174 176 C198 168 206 146 194 136 C184 128 174 144 168 162 Z" fill="#C58B57"/>
+
+    <!-- Hind legs (longer) -->
+    <ellipse cx="78" cy="196" rx="22" ry="34" transform="rotate(-14 78 196)" fill="#C58B57"/>
+    <ellipse cx="178" cy="196" rx="22" ry="34" transform="rotate(14 178 196)" fill="#C58B57"/>
+
+    <!-- Body -->
+    <ellipse cx="128" cy="174" rx="48" ry="44" fill="#E0AE79"/>
+    <!-- Tummy patch -->
+    <ellipse cx="128" cy="178" rx="26" ry="28" fill="#FFF8E7" stroke="none"/>
+
+    <!-- Front legs (shorter) -->
+    <rect x="94" y="182" width="24" height="44" rx="12" fill="#E0AE79"/>
+    <rect x="138" y="182" width="24" height="44" rx="12" fill="#E0AE79"/>
+
+    <!-- Collar -->
+    <path d="M96 142 Q128 156 160 142" fill="none" stroke="#FF6B6B" stroke-width="12"/>
+    <path d="M96 142 Q128 156 160 142" fill="none" stroke="#4A3728" stroke-width="4"/>
+
+    <!-- Head -->
+    <circle cx="128" cy="90" r="54" fill="#E0AE79"/>
+
+    <!-- Long floppy ears (obviously drooping downward) -->
+    <ellipse cx="70" cy="108" rx="20" ry="46" transform="rotate(10 70 108)" fill="#B07A4E"/>
+    <ellipse cx="186" cy="108" rx="20" ry="46" transform="rotate(-10 186 108)" fill="#B07A4E"/>
+  </g>
+
+  <!-- Muzzle & Facial features -->
+  <ellipse cx="128" cy="106" rx="30" ry="22" fill="#FFF8E7"/>
+  <!-- Cheeks -->
+  <ellipse cx="92" cy="104" rx="9" ry="6" fill="#FF6B6B" fill-opacity="0.45"/>
+  <ellipse cx="164" cy="104" rx="9" ry="6" fill="#FF6B6B" fill-opacity="0.45"/>
+  <!-- Eyes -->
+  <g fill="#4A3728">
+    <circle cx="106" cy="84" r="8"/>
+    <circle cx="150" cy="84" r="8"/>
+    <!-- Nose -->
+    <ellipse cx="128" cy="98" rx="10" ry="7"/>
+  </g>
+  <!-- Eye shine -->
+  <g fill="#FFFFFF">
+    <circle cx="103" cy="81" r="2.5"/>
+    <circle cx="147" cy="81" r="2.5"/>
+  </g>
+  <!-- Cute mouth -->
+  <path d="M128 105 v6 M128 111 c-5 7-13 7-17 2 M128 111 c5 7 13 7 17 2" stroke="#4A3728" stroke-width="5" fill="none" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- White outer halo -->
+  <circle cx="128" cy="128" r="112" fill="#FFFFFF"/>
+
+  <!-- Gear body with #4A3728 10px outline -->
+  <path d="M114 44 L142 44 L148 64 C156 66 164 70 171 75 L188 64 L208 84 L197 101 C202 108 206 116 208 124 L228 130 L228 158 L208 164 C206 172 202 180 197 187 L208 204 L188 224 L171 213 C164 218 156 222 148 224 L142 244 L114 244 L108 224 C100 222 92 218 85 213 L68 224 L48 204 L59 187 C54 180 50 172 48 164 L28 158 L28 130 L48 124 C50 116 54 108 59 101 L48 84 L68 64 L85 75 C92 70 100 66 108 64 Z" transform="translate(0 -16)" fill="#B8C4CC" stroke="#4A3728" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+
+  <!-- Inner center hole -->
+  <circle cx="128" cy="128" r="32" fill="#FFF8E7" stroke="#4A3728" stroke-width="10"/>
+
+  <!-- Highlight -->
+  <path d="M90 88 A54 54 0 0 1 154 78" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" opacity="0.7"/>
+</svg>

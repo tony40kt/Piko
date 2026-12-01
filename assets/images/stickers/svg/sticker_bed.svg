@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- White sticker outer border -->
+  <g stroke="#FFFFFF" stroke-width="22" stroke-linejoin="round" stroke-linecap="round" fill="#FFFFFF">
+    <!-- Bed legs -->
+    <rect x="44" y="188" width="18" height="24" rx="8"/>
+    <rect x="194" y="188" width="18" height="24" rx="8"/>
+    <!-- Headboard -->
+    <rect x="52" y="56" width="152" height="84" rx="22"/>
+    <!-- Bed frame / mattress -->
+    <rect x="34" y="128" width="188" height="68" rx="18"/>
+  </g>
+
+  <!-- Main bed shapes with #4A3728 10px outline -->
+  <g stroke="#4A3728" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Bed legs -->
+    <rect x="44" y="188" width="18" height="24" rx="8" fill="#B07A4E"/>
+    <rect x="194" y="188" width="18" height="24" rx="8" fill="#B07A4E"/>
+
+    <!-- Wooden Headboard -->
+    <rect x="52" y="56" width="152" height="76" rx="22" fill="#E0AE79"/>
+    <rect x="68" y="72" width="120" height="36" rx="12" fill="#C58B57" stroke-width="6"/>
+
+    <!-- Mattress / Sheet -->
+    <rect x="38" y="116" width="180" height="58" rx="18" fill="#FFF8E7"/>
+
+    <!-- Pillow -->
+    <rect x="80" y="92" width="96" height="36" rx="16" fill="#FFD93D" stroke-width="8"/>
+
+    <!-- Cozy Blanket / Quilt covering lower half -->
+    <path d="M38 138 Q128 126 218 138 L218 168 Q218 182 204 182 L52 182 Q38 182 38 168 Z" fill="#6BCB77"/>
+    <!-- Blanket folded cuff -->
+    <path d="M38 134 Q128 122 218 134 L218 148 Q128 136 38 148 Z" fill="#FFF8E7" stroke-width="8"/>
+
+    <!-- Wooden Footboard / Base -->
+    <rect x="34" y="168" width="188" height="26" rx="12" fill="#E0AE79"/>
+  </g>
+</svg>

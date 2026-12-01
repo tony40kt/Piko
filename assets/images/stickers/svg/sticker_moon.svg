@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- White sticker outer border -->
+  <path d="M 176 56 C 44 56 44 200 176 200 C 150 200 150 56 176 56 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="22" stroke-linejoin="round" stroke-linecap="round"/>
+
+  <!-- Main crescent moon -->
+  <path d="M 176 56 C 44 56 44 200 176 200 C 150 200 150 56 176 56 Z" fill="#FFD93D" stroke="#4A3728" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+
+  <!-- Face -->
+  <ellipse cx="112" cy="112" rx="7" ry="9" fill="#4A3728"/>
+  <ellipse cx="140" cy="110" rx="7" ry="9" fill="#4A3728"/>
+  <circle cx="110" cy="109" r="2.5" fill="#FFFFFF"/>
+  <circle cx="138" cy="107" r="2.5" fill="#FFFFFF"/>
+  <ellipse cx="100" cy="128" rx="8" ry="5" fill="#FF6B6B" fill-opacity="0.5"/>
+  <ellipse cx="152" cy="126" rx="8" ry="5" fill="#FF6B6B" fill-opacity="0.5"/>
+  <path d="M114 134 Q124 146 134 134" fill="none" stroke="#4A3728" stroke-width="7" stroke-linecap="round"/>
+</svg>

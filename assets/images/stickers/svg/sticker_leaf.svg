@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- White sticker outer border -->
+  <g fill="#FFFFFF" stroke="#FFFFFF" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M 128 34 C 176 74 182 150 128 210 C 74 150 80 74 128 34 Z"/>
+    <line x1="128" y1="210" x2="128" y2="232"/>
+  </g>
+
+  <!-- Main leaf -->
+  <g fill="#6BCB77" stroke="#4A3728" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M 128 34 C 176 74 182 150 128 210 C 74 150 80 74 128 34 Z"/>
+    <line x1="128" y1="210" x2="128" y2="232"/>
+  </g>
+
+  <!-- Veins -->
+  <g stroke="#4FA05B" stroke-width="7" stroke-linecap="round" fill="none">
+    <path d="M 128 46 L 128 198"/>
+    <path d="M 128 92 L 104 108"/>
+    <path d="M 128 92 L 152 108"/>
+    <path d="M 128 148 L 106 160"/>
+    <path d="M 128 148 L 150 160"/>
+  </g>
+
+  <!-- Face -->
+  <ellipse cx="114" cy="126" rx="6" ry="8" fill="#4A3728"/>
+  <ellipse cx="142" cy="126" rx="6" ry="8" fill="#4A3728"/>
+  <circle cx="112" cy="123" r="2.2" fill="#FFFFFF"/>
+  <circle cx="140" cy="123" r="2.2" fill="#FFFFFF"/>
+  <ellipse cx="104" cy="138" rx="7" ry="4.5" fill="#FF6B6B" fill-opacity="0.5"/>
+  <ellipse cx="152" cy="138" rx="7" ry="4.5" fill="#FF6B6B" fill-opacity="0.5"/>
+  <path d="M119 140 Q128 150 137 140" fill="none" stroke="#4A3728" stroke-width="6" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- White sticker outer border -->
+  <g fill="#FFFFFF" stroke="#FFFFFF" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <circle cx="128" cy="46" r="22"/>
+    <rect x="112" y="58" width="32" height="128" rx="14"/>
+    <rect x="80" y="76" width="96" height="16" rx="8"/>
+    <path d="M 74 178 C 82 216 174 216 182 178 C 156 194 100 194 74 178 Z"/>
+    <path d="M 74 178 L 58 156 L 88 176 Z"/>
+    <path d="M 182 178 L 198 156 L 168 176 Z"/>
+  </g>
+
+  <!-- Anchor -->
+  <g fill="#4D96FF" stroke="#4A3728" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+    <circle cx="128" cy="46" r="22"/>
+    <rect x="112" y="58" width="32" height="128" rx="14"/>
+    <rect x="80" y="76" width="96" height="16" rx="8"/>
+    <path d="M 74 178 C 82 216 174 216 182 178 C 156 194 100 194 74 178 Z"/>
+    <path d="M 74 178 L 58 156 L 88 176 Z"/>
+    <path d="M 182 178 L 198 156 L 168 176 Z"/>
+  </g>
+
+  <!-- Ring hole -->
+  <circle cx="128" cy="46" r="8" fill="#FFF8E7"/>
+
+  <!-- Face -->
+  <ellipse cx="120" cy="112" rx="6" ry="8" fill="#4A3728"/>
+  <ellipse cx="136" cy="112" rx="6" ry="8" fill="#4A3728"/>
+  <circle cx="118" cy="109" r="2.2" fill="#FFFFFF"/>
+  <circle cx="134" cy="109" r="2.2" fill="#FFFFFF"/>
+  <ellipse cx="111" cy="124" rx="7" ry="4.5" fill="#FF6B6B" fill-opacity="0.5"/>
+  <ellipse cx="145" cy="124" rx="7" ry="4.5" fill="#FF6B6B" fill-opacity="0.5"/>
+  <path d="M123 122 Q128 130 133 122" fill="none" stroke="#4A3728" stroke-width="6" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- White sticker outer border -->
+  <g stroke="#FFFFFF" stroke-width="22" stroke-linejoin="round" stroke-linecap="round" fill="#FFFFFF">
+    <!-- Small pebble -->
+    <path d="M168 186 C168 164 186 150 204 154 C220 158 228 176 224 194 C220 206 202 210 184 208 C172 206 168 198 168 186 Z"/>
+    <!-- Main rock -->
+    <path d="M36 172 C32 132 54 88 94 76 C134 64 176 80 192 118 C206 150 194 196 158 204 C122 212 72 210 48 196 C40 190 38 182 36 172 Z"/>
+    <!-- Little sprout -->
+    <path d="M116 74 C114 56 102 44 88 46 C92 60 104 70 116 74 Z"/>
+    <path d="M116 74 C122 54 138 44 150 50 C142 64 128 72 116 74 Z"/>
+  </g>
+
+  <!-- Main rock shapes with #4A3728 10px outline -->
+  <g stroke="#4A3728" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Little sprout -->
+    <path d="M116 74 C114 56 102 44 88 46 C92 60 104 70 116 74 Z" fill="#6BCB77" stroke-width="8"/>
+    <path d="M116 74 C122 54 138 44 150 50 C142 64 128 72 116 74 Z" fill="#6BCB77" stroke-width="8"/>
+
+    <!-- Main rock -->
+    <path d="M36 172 C32 132 54 88 94 76 C134 64 176 80 192 118 C206 150 194 196 158 204 C122 212 72 210 48 196 C40 190 38 182 36 172 Z" fill="#C2C5D0"/>
+
+    <!-- Small pebble -->
+    <path d="M168 186 C168 164 186 150 204 154 C220 158 228 176 224 194 C220 206 202 210 184 208 C172 206 168 198 168 186 Z" fill="#9FA4B4"/>
+  </g>
+
+  <!-- Rock highlight -->
+  <path d="M68 108 Q96 86 132 90" fill="none" stroke="#EFEFF5" stroke-width="8" stroke-linecap="round"/>
+
+  <!-- Cute face -->
+  <circle cx="92" cy="140" r="6.5" fill="#4A3728"/>
+  <circle cx="136" cy="140" r="6.5" fill="#4A3728"/>
+  <circle cx="90" cy="138" r="2.2" fill="#FFFFFF"/>
+  <circle cx="134" cy="138" r="2.2" fill="#FFFFFF"/>
+  <ellipse cx="78" cy="152" rx="9" ry="5.5" fill="#FF6B6B" fill-opacity="0.5"/>
+  <ellipse cx="150" cy="152" rx="9" ry="5.5" fill="#FF6B6B" fill-opacity="0.5"/>
+  <path d="M104 152 Q114 162 124 152" fill="none" stroke="#4A3728" stroke-width="6" stroke-linecap="round"/>
+</svg>

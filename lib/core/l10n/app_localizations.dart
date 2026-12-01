@@ -1,12 +1,22 @@
+import 'dart:convert';
+
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 
-/// 基礎介面文字（英文、繁體中文、簡體中文）。
+/// 多語系文字。
+///
+/// 所有字串都存在 <code>assets/json/i18n/*.json</code>，
+/// 新增語言只需加一個 JSON 檔，唔需要改 Dart 程式碼。
 class AppLocalizations {
-  AppLocalizations(this.locale);
+  AppLocalizations(this.locale, this._strings);
 
   /// 目前語系
   final Locale locale;
+
+  /// 目前語系的字串表
+  final Map<String, String> _strings;
 
   /// 支援的語系清單
   static const supportedLocales = <Locale>[
@@ -31,72 +41,89 @@ class AppLocalizations {
   static AppLocalizations of(BuildContext context) =>
       Localizations.of<AppLocalizations>(context, AppLocalizations)!;
 
-  // 英文字串
-  static const _en = <String, String>{
-    'appTitle': 'Magic Sticker Island',
-    'createProfileTitle': 'Create Child Profile',
-    'nameLabel': "Child's name",
-    'nameRequired': 'Please enter a name',
-    'createProfileButton': 'Create',
-    'selectProfileTitle': 'Who is playing?',
-    'homeTitle': 'Home',
-    'welcome': 'Welcome, {name}!',
-    'addProfile': 'Add profile',
-  };
+  static const List<String> _allAssets = [
+    'assets/json/i18n/en.json',
+    'assets/json/i18n/zh-TW.json',
+    'assets/json/i18n/zh-CN.json',
+  ];
 
-  // 繁體中文字串
-  static const _zhTW = <String, String>{
-    'appTitle': '奇妙貼貼島',
-    'createProfileTitle': '建立個人檔案',
-    'nameLabel': '小朋友的名字',
-    'nameRequired': '請輸入名字',
-    'createProfileButton': '建立',
-    'selectProfileTitle': '誰要來玩？',
-    'homeTitle': '主頁',
-    'welcome': '歡迎，{name}！',
-    'addProfile': '新增帳戶',
-  };
+  static final Map<String, Map<String, String>> _cache = {};
+  static bool _preloaded = false;
 
-  // 簡體中文字串
-  static const _zhCN = <String, String>{
-    'appTitle': '奇妙贴贴岛',
-    'createProfileTitle': '创建个人档案',
-    'nameLabel': '小朋友的名字',
-    'nameRequired': '请输入名字',
-    'createProfileButton': '创建',
-    'selectProfileTitle': '谁要来玩？',
-    'homeTitle': '主页',
-    'welcome': '欢迎，{name}！',
-    'addProfile': '新增账户',
-  };
-
-  /// 依語系挑選字串表：非中文用英文；中文依文字(script)或地區判斷繁/簡。
-  Map<String, String> get _strings {
-    // 非中文一律使用英文
-    if (locale.languageCode != 'zh') return _en;
-    final traditional = locale.scriptCode == 'Hant' ||
-        (locale.scriptCode == null &&
-            (locale.countryCode == 'TW' ||
-                locale.countryCode == 'HK' ||
-                locale.countryCode == 'MO'));
-    // 繁體：Hant，或未指定 script 且地區為 TW/HK/MO
-    return traditional ? _zhTW : _zhCN;
+  /// 預先載入所有語系字典。
+  ///
+  /// 預載後 [delegate] 會以同步方式提供文字，首幀即可正確顯示，
+  /// 亦令 widget test 唔需要等待真實 I/O。
+  static Future<void> preload({AssetBundle? bundle}) async {
+    for (final asset in _allAssets) {
+      if (_cache.containsKey(asset)) continue;
+      try {
+        _cache[asset] = await _loadStringsAsset(asset, bundle);
+      } catch (_) {
+        _cache[asset] = const <String, String>{};
+      }
+    }
+    _preloaded = true;
   }
 
-  /// 取得字串，缺少時退回英文。
-  String _t(String key) => _strings[key] ?? _en[key]!;
+  static Map<String, String>? _cacheFor(Locale locale) {
+    if (!_preloaded) return null;
+    final strings = _cache[_assetFor(locale)];
+    if (strings == null || strings.isEmpty) return null;
+    return strings;
+  }
 
-  // 以下為各項介面文字
-  String get appTitle => _t('appTitle');
-  String get createProfileTitle => _t('createProfileTitle');
-  String get nameLabel => _t('nameLabel');
-  String get nameRequired => _t('nameRequired');
-  String get createProfileButton => _t('createProfileButton');
-  String get selectProfileTitle => _t('selectProfileTitle');
-  String get homeTitle => _t('homeTitle');
-  String get addProfile => _t('addProfile');
+  /// 低記憶體時清空已載入的語系字典快取。
+  ///
+  /// 清空後唔影響目前畫面上已建立的 [AppLocalizations] 實例
+  /// （它們仍持有自己的字串表）；下一次 delegate 需要文字時會
+  /// 重新由 assets 讀取。
+  static void clearCache() {
+    _cache.clear();
+    _preloaded = false;
+  }
+
+  /// 取得字串；可用 args 代入 <code>{key}</code> 佔位符。
+  ///
+  /// 缺少翻譯時退回 key 本身，方便開發時一眼看出未翻譯項目。
+  String t(String key, {Map<String, String>? args}) {
+    var value = _strings[key] ?? key;
+    if (args != null) {
+      args.forEach((name, replacement) {
+        value = value.replaceAll('{$name}', replacement);
+      });
+    }
+    return value;
+  }
+
+  // 常用字串的具名存取器（讓畫面程式碼更易讀）。
+  String get appTitle => t('appTitle');
+  String get createProfileTitle => t('createProfileTitle');
+  String get nameLabel => t('nameLabel');
+  String get nameRequired => t('nameRequired');
+  String get createProfileButton => t('createProfileButton');
+  String get selectProfileTitle => t('selectProfileTitle');
+  String get homeTitle => t('homeTitle');
+  String get addProfile => t('addProfile');
+  String get settingsTitle => t('settingsTitle');
+  String get islandTitle => t('islandTitle');
+  String get houseTitle => t('houseTitle');
+  String get gamesTitle => t('gamesTitle');
+  String get coinLabel => t('coinsLabel');
+
   /// 歡迎訊息，將 {name} 替換為名字。
-  String welcome(String name) => _t('welcome').replaceAll('{name}', name);
+  String welcome(String name) => t('welcome', args: {'name': name});
+}
+
+/// 語系對應的字典檔路徑。
+String _assetFor(Locale locale) {
+  if (locale.languageCode != 'zh') return 'assets/json/i18n/en.json';
+  final isTraditional = locale.scriptCode == 'Hant' ||
+      (locale.scriptCode == null &&
+          const ['TW', 'HK', 'MO'].contains(locale.countryCode));
+  return isTraditional
+      ? 'assets/json/i18n/zh-TW.json'
+      : 'assets/json/i18n/zh-CN.json';
 }
 
 /// 本地化代理實作。
@@ -108,8 +135,37 @@ class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> 
       const ['en', 'zh'].contains(locale.languageCode);
 
   @override
-  Future<AppLocalizations> load(Locale locale) async => AppLocalizations(locale);
+  Future<AppLocalizations> load(Locale locale) {
+    final cached = AppLocalizations._cacheFor(locale);
+    if (cached != null) {
+      return SynchronousFuture<AppLocalizations>(
+        AppLocalizations(locale, cached),
+      );
+    }
+    return _loadAsync(locale);
+  }
+
+  static Future<AppLocalizations> _loadAsync(Locale locale) async {
+    Map<String, String> strings;
+    try {
+      strings = await _loadStringsAsset(_assetFor(locale));
+    } catch (_) {
+      // 字典檔缺失時退回英文，唔好令整個 App 開唔到。
+      strings = await _loadStringsAsset('assets/json/i18n/en.json');
+    }
+    return AppLocalizations(locale, strings);
+  }
 
   @override
   bool shouldReload(_AppLocalizationsDelegate old) => false;
+}
+
+/// 讀取並解析單一字典檔。
+Future<Map<String, String>> _loadStringsAsset(
+  String asset, [
+  AssetBundle? bundle,
+]) async {
+  final raw = await (bundle ?? rootBundle).loadString(asset);
+  final decoded = jsonDecode(raw) as Map<String, dynamic>;
+  return decoded.map((key, value) => MapEntry(key, value.toString()));
 }

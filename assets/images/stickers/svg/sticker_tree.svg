@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- White sticker outer border -->
+  <g stroke="#FFFFFF" stroke-width="22" stroke-linejoin="round" stroke-linecap="round" fill="#FFFFFF">
+    <!-- Trunk -->
+    <path d="M106 232 C108 198 110 172 108 152 L148 152 C146 172 148 198 150 232 Z"/>
+    <!-- Canopy -->
+    <path d="M128 32 C156 32 178 50 182 74 C206 78 220 100 216 124 C212 148 190 162 164 160 C152 168 140 170 128 170 C116 170 104 168 92 160 C66 162 44 148 40 124 C36 100 50 78 74 74 C78 50 100 32 128 32 Z"/>
+  </g>
+
+  <!-- Main tree shapes with #4A3728 10px outline -->
+  <g stroke="#4A3728" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Trunk -->
+    <path d="M106 232 C108 198 110 172 108 152 L148 152 C146 172 148 198 150 232 Z" fill="#E0AE79"/>
+    <path d="M122 184 L122 214" fill="none" stroke-width="6"/>
+    <path d="M136 196 L136 220" fill="none" stroke-width="6"/>
+
+    <!-- Canopy -->
+    <path d="M128 32 C156 32 178 50 182 74 C206 78 220 100 216 124 C212 148 190 162 164 160 C152 168 140 170 128 170 C116 170 104 168 92 160 C66 162 44 148 40 124 C36 100 50 78 74 74 C78 50 100 32 128 32 Z" fill="#6BCB77"/>
+  </g>
+
+  <!-- Canopy soft highlight -->
+  <path d="M84 62 Q108 44 142 48" fill="none" stroke="#95E19E" stroke-width="8" stroke-linecap="round"/>
+
+  <!-- Cute little fruits -->
+  <circle cx="82" cy="90" r="9" fill="#FF6B6B" stroke="#4A3728" stroke-width="6"/>
+  <circle cx="176" cy="94" r="9" fill="#FF6B6B" stroke="#4A3728" stroke-width="6"/>
+
+  <!-- Cute face -->
+  <circle cx="108" cy="116" r="6.5" fill="#4A3728"/>
+  <circle cx="148" cy="116" r="6.5" fill="#4A3728"/>
+  <circle cx="106" cy="114" r="2.2" fill="#FFFFFF"/>
+  <circle cx="146" cy="114" r="2.2" fill="#FFFFFF"/>
+  <ellipse cx="94" cy="128" rx="9" ry="5.5" fill="#FF6B6B" fill-opacity="0.5"/>
+  <ellipse cx="162" cy="128" rx="9" ry="5.5" fill="#FF6B6B" fill-opacity="0.5"/>
+  <path d="M118 128 Q128 138 138 128" fill="none" stroke="#4A3728" stroke-width="6" stroke-linecap="round"/>
+</svg>

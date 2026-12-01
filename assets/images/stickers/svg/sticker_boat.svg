@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- White sticker outer border -->
+  <g stroke="#FFFFFF" stroke-width="22" stroke-linejoin="round" stroke-linecap="round" fill="#FFFFFF">
+    <path d="M52 164 Q52 206 128 206 Q204 206 204 164 Z"/>
+    <path d="M132 68 L132 156 L196 156 Z"/>
+    <path d="M124 68 L124 132 L80 132 Z"/>
+    <path d="M128 58 L158 66 L128 74 Z"/>
+  </g>
+
+  <!-- Main boat shapes with #4A3728 10px outline -->
+  <g stroke="#4A3728" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M52 164 Q52 206 128 206 Q204 206 204 164 Z" fill="#FF6B6B"/>
+    <path d="M132 68 L132 156 L196 156 Z" fill="#FFF8E7"/>
+    <path d="M124 68 L124 132 L80 132 Z" fill="#FFD93D"/>
+    <path d="M128 58 L158 66 L128 74 Z" fill="#FF6B6B"/>
+  </g>
+
+  <!-- Mast -->
+  <line x1="128" y1="60" x2="128" y2="170" stroke="#4A3728" stroke-width="8" stroke-linecap="round"/>
+
+  <!-- Face -->
+  <circle cx="110" cy="180" r="6" fill="#4A3728"/>
+  <circle cx="146" cy="180" r="6" fill="#4A3728"/>
+  <circle cx="108" cy="178" r="2" fill="#FFFFFF"/>
+  <circle cx="144" cy="178" r="2" fill="#FFFFFF"/>
+  <path d="M120 192 Q128 200 136 192" fill="none" stroke="#4A3728" stroke-width="6" stroke-linecap="round"/>
+  <ellipse cx="102" cy="186" rx="6" ry="4" fill="#FFD93D" fill-opacity="0.6"/>
+  <ellipse cx="154" cy="186" rx="6" ry="4" fill="#FFD93D" fill-opacity="0.6"/>
+</svg>

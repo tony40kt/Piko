@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- White sticker outer border -->
+  <g stroke="#FFFFFF" stroke-width="22" stroke-linejoin="round" stroke-linecap="round" fill="#FFFFFF">
+    <path d="M176 208 C206 204 220 182 210 158" fill="none"/>
+    <path d="M128 136 C100 136 82 158 78 188 C74 210 84 224 102 224 L154 224 C172 224 182 210 178 188 C174 158 156 136 128 136 Z"/>
+    <path d="M92 78 L86 34 L126 58 Z"/>
+    <path d="M164 78 L170 34 L130 58 Z"/>
+    <circle cx="128" cy="104" r="44"/>
+  </g>
+
+  <!-- Main cat shapes with #4A3728 10px outline -->
+  <g stroke="#4A3728" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M176 208 C206 204 220 182 210 158" fill="none" stroke="#FFA45B" stroke-width="18"/>
+
+    <path d="M128 136 C100 136 82 158 78 188 C74 210 84 224 102 224 L154 224 C172 224 182 210 178 188 C174 158 156 136 128 136 Z" fill="#FFA45B"/>
+
+    <path d="M128 168 C112 168 104 182 104 198 C104 212 113 220 128 220 C143 220 152 212 152 198 C152 182 144 168 128 168 Z" fill="#FFF8E7" stroke-width="8"/>
+
+    <path d="M92 78 L86 34 L126 58 Z" fill="#FFA45B"/>
+    <path d="M164 78 L170 34 L130 58 Z" fill="#FFA45B"/>
+    <path d="M97 70 L93 47 L115 60 Z" fill="#FF6B6B" stroke-width="5"/>
+    <path d="M159 70 L163 47 L141 60 Z" fill="#FF6B6B" stroke-width="5"/>
+
+    <circle cx="128" cy="104" r="44" fill="#FFA45B"/>
+  </g>
+
+  <!-- Face details -->
+  <g>
+    <ellipse cx="101" cy="120" rx="10" ry="6" fill="#FFD93D" fill-opacity="0.65"/>
+    <ellipse cx="155" cy="120" rx="10" ry="6" fill="#FFD93D" fill-opacity="0.65"/>
+    <ellipse cx="112" cy="99" rx="7" ry="9" fill="#4A3728"/>
+    <ellipse cx="144" cy="99" rx="7" ry="9" fill="#4A3728"/>
+    <circle cx="110" cy="96" r="2.5" fill="#FFFFFF"/>
+    <circle cx="142" cy="96" r="2.5" fill="#FFFFFF"/>
+    <path d="M128 112 L136 118 L128 124 L120 118 Z" fill="#FF6B6B" stroke="#4A3728" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M128 124 L128 130" fill="none" stroke="#4A3728" stroke-width="5" stroke-linecap="round"/>
+    <path d="M128 130 C121 137 114 135 112 130" fill="none" stroke="#4A3728" stroke-width="5" stroke-linecap="round"/>
+    <path d="M128 130 C135 137 142 135 144 130" fill="none" stroke="#4A3728" stroke-width="5" stroke-linecap="round"/>
+    <g stroke="#4A3728" stroke-width="5" stroke-linecap="round" fill="none">
+      <path d="M96 114 L72 110"/>
+      <path d="M96 124 L74 128"/>
+      <path d="M160 114 L184 110"/>
+      <path d="M160 124 L182 128"/>
+    </g>
+  </g>
+</svg>

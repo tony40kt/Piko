@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- White sticker outer border -->
+  <g fill="#FFFFFF" stroke="#FFFFFF" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M 42 176 C 42 118 76 90 122 90 C 164 90 190 114 194 152 L 194 196 L 42 196 Z"/>
+    <path d="M 122 90 C 108 88 94 74 98 52 C 102 34 124 28 134 40"/>
+  </g>
+
+  <!-- Wave body -->
+  <g fill="#4D96FF" stroke="#4A3728" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M 42 176 C 42 118 76 90 122 90 C 164 90 190 114 194 152 L 194 196 L 42 196 Z"/>
+    <path d="M 122 90 C 108 88 94 74 98 52 C 102 34 124 28 134 40"/>
+  </g>
+
+  <!-- Foam -->
+  <g stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" fill="none">
+    <path d="M 64 138 C 82 126 102 122 118 130"/>
+    <path d="M 102 60 C 106 52 106 44 102 38"/>
+  </g>
+
+  <!-- Face -->
+  <ellipse cx="106" cy="162" rx="7" ry="9" fill="#4A3728"/>
+  <ellipse cx="140" cy="162" rx="7" ry="9" fill="#4A3728"/>
+  <circle cx="104" cy="159" r="2.4" fill="#FFFFFF"/>
+  <circle cx="138" cy="159" r="2.4" fill="#FFFFFF"/>
+  <ellipse cx="96" cy="176" rx="7" ry="4.5" fill="#FF6B6B" fill-opacity="0.5"/>
+  <ellipse cx="150" cy="176" rx="7" ry="4.5" fill="#FF6B6B" fill-opacity="0.5"/>
+  <path d="M114 172 Q128 182 142 172" fill="none" stroke="#4A3728" stroke-width="6" stroke-linecap="round"/>
+</svg>

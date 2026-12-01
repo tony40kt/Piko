@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- White outer halo -->
+  <circle cx="128" cy="128" r="112" fill="#FFFFFF"/>
+
+  <!-- Star -->
+  <polygon points="128.0,54.0 145.6,103.7 198.4,105.1 156.5,137.3 171.5,187.9 128.0,158.0 84.5,187.9 99.5,137.3 57.6,105.1 110.4,103.7" fill="#FFD93D" stroke="#4A3728" stroke-width="10" stroke-linejoin="round"/>
+
+  <!-- Shine -->
+  <ellipse cx="100" cy="98" rx="12" ry="20" fill="#FFFFFF" opacity="0.6" transform="rotate(-28 100 98)"/>
+</svg>

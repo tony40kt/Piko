@@ -6,3 +6,9 @@ build/
 *.iml
 local.properties
 pubspec.lock
+
+# Release 簽名（不可入版控）
+android/key.properties
+android/app/upload-keystore.jks
+*.jks
+*.keystore

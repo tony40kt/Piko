@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- White sticker outer border -->
+  <g stroke="#FFFFFF" stroke-width="22" stroke-linejoin="round" stroke-linecap="round" fill="#FFFFFF">
+    <!-- Left & Right Legs -->
+    <path d="M70 164 C48 164 34 176 30 194"/>
+    <path d="M74 182 C54 188 42 202 42 218"/>
+    <path d="M186 164 C208 164 222 176 226 194"/>
+    <path d="M182 182 C202 188 214 202 214 218"/>
+    <!-- Left & Right Claws -->
+    <path d="M72 130 C52 114 48 92 56 76"/>
+    <path d="M56 88 C32 84 22 62 34 44 C46 46 54 58 56 72 C62 56 76 48 84 56 C86 76 76 90 56 88 Z"/>
+    <path d="M184 130 C204 114 208 92 200 76"/>
+    <path d="M200 88 C224 84 234 62 222 44 C210 46 202 58 200 72 C194 56 180 48 172 56 C170 76 180 90 200 88 Z"/>
+    <!-- Eye stalks & Round eyes -->
+    <circle cx="96" cy="96" r="18"/>
+    <circle cx="160" cy="96" r="18"/>
+    <!-- Main body -->
+    <ellipse cx="128" cy="156" rx="68" ry="48"/>
+  </g>
+
+  <!-- Main crab shapes with #4A3728 10px outline -->
+  <g stroke="#4A3728" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Legs -->
+    <path d="M70 164 C48 164 34 176 30 194" fill="none"/>
+    <path d="M74 182 C54 188 42 202 42 218" fill="none"/>
+    <path d="M186 164 C208 164 222 176 226 194" fill="none"/>
+    <path d="M182 182 C202 188 214 202 214 218" fill="none"/>
+
+    <!-- Claw arms -->
+    <path d="M72 130 C52 114 48 92 56 76" fill="none"/>
+    <path d="M184 130 C204 114 208 92 200 76" fill="none"/>
+
+    <!-- Two Claws -->
+    <path d="M56 88 C32 84 22 62 34 44 C46 46 54 58 56 72 C62 56 76 48 84 56 C86 76 76 90 56 88 Z" fill="#FF6B6B"/>
+    <path d="M200 88 C224 84 234 62 222 44 C210 46 202 58 200 72 C194 56 180 48 172 56 C170 76 180 90 200 88 Z" fill="#FF6B6B"/>
+
+    <!-- Eye stalks -->
+    <line x1="104" y1="118" x2="98" y2="104"/>
+    <line x1="152" y1="118" x2="158" y2="104"/>
+
+    <!-- Body -->
+    <ellipse cx="128" cy="156" rx="68" ry="48" fill="#FF6B6B"/>
+
+    <!-- Round Eyes -->
+    <circle cx="96" cy="96" r="18" fill="#FFF8E7"/>
+    <circle cx="160" cy="96" r="18" fill="#FFF8E7"/>
+  </g>
+
+  <!-- Tummy accent -->
+  <ellipse cx="128" cy="172" rx="44" ry="22" fill="#FFA45B" fill-opacity="0.65"/>
+  <!-- Cheeks -->
+  <ellipse cx="86" cy="158" rx="10" ry="6" fill="#FFD93D" fill-opacity="0.7"/>
+  <ellipse cx="170" cy="158" rx="10" ry="6" fill="#FFD93D" fill-opacity="0.7"/>
+  <!-- Pupils & eye shine -->
+  <g fill="#4A3728">
+    <circle cx="98" cy="96" r="8"/>
+    <circle cx="158" cy="96" r="8"/>
+  </g>
+  <g fill="#FFFFFF">
+    <circle cx="95" cy="93" r="3"/>
+    <circle cx="155" cy="93" r="3"/>
+  </g>
+  <!-- Cute smile -->
+  <path d="M112 158 Q128 172 144 158" fill="none" stroke="#4A3728" stroke-width="7" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 128" width="384" height="128">
+  <!-- White halo circles -->
+  <circle cx="80" cy="64" r="44" fill="#FFFFFF"/>
+  <circle cx="192" cy="64" r="44" fill="#FFFFFF"/>
+  <circle cx="304" cy="64" r="44" fill="#FFFFFF"/>
+
+  <!-- Home -->
+  <g stroke="#4A3728" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M 80 30 L 114 58 L 46 58 Z" fill="#FFA45B" stroke-width="6"/>
+    <rect x="54" y="56" width="52" height="32" rx="6" fill="#FFF8E7" stroke-width="6"/>
+    <rect x="70" y="68" width="20" height="20" rx="5" fill="#FF6B6B" stroke-width="5"/>
+  </g>
+
+  <!-- Settings (gear) -->
+  <g fill="#FFA45B" stroke="#4A3728" stroke-width="6" stroke-linejoin="round">
+    <rect x="186" y="28" width="12" height="22" rx="3"/>
+    <rect x="186" y="28" width="12" height="22" rx="3" transform="rotate(45 192 64)"/>
+    <rect x="186" y="28" width="12" height="22" rx="3" transform="rotate(90 192 64)"/>
+    <rect x="186" y="28" width="12" height="22" rx="3" transform="rotate(135 192 64)"/>
+    <rect x="186" y="28" width="12" height="22" rx="3" transform="rotate(180 192 64)"/>
+    <rect x="186" y="28" width="12" height="22" rx="3" transform="rotate(225 192 64)"/>
+    <rect x="186" y="28" width="12" height="22" rx="3" transform="rotate(270 192 64)"/>
+    <rect x="186" y="28" width="12" height="22" rx="3" transform="rotate(315 192 64)"/>
+  </g>
+  <circle cx="192" cy="64" r="26" fill="#FFD93D" stroke="#4A3728" stroke-width="6"/>
+  <circle cx="192" cy="64" r="10" fill="#FFF8E7" stroke="#4A3728" stroke-width="5"/>
+
+  <!-- Back (left arrow) -->
+  <g fill="#6BCB77" stroke="#4A3728" stroke-width="6" stroke-linejoin="round">
+    <polygon points="286,64 308,44 308,84"/>
+    <rect x="304" y="58" width="28" height="12" rx="4"/>
+  </g>
+</svg>

@@ -4,9 +4,20 @@ import 'subscription_manager.dart';
 
 /// 說明開啟付費牆的原因，方便 UI 顯示對應文案。
 enum PaywallReason {
+  /// 嘗試解鎖區域 1~4（免費版僅開放區域 0）。
   lockedIsland,
+
+  /// 免費用戶嘗試建立第二個兒童檔案。
   additionalChildProfile,
+
+  /// 已達標但未訂閱，無法領取累積限定貼紙。
   dailyChallengeSticker,
+
+  /// 免費版當日冒險傳送門次數已用完。
+  portalDailyLimit,
+
+  /// 免費版當日已玩過每日挑戰，想再挑戰一次。
+  secondDailyChallenge,
 }
 
 /// 集中管理付費牆的顯示狀態與訂閱後的自動關閉。
