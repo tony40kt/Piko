@@ -1,12 +1,12 @@
 # Codemagic CI/CD — Piko（奇妙貼貼島）
-# 使用前：在 Codemagic > Teams > Integrations 加入 App Store Connect API Key，命名為 PikoAppStoreConnect
+# 簽名憑證使用 Codemagic Team 已上傳的 Code signing identities：
+#   certificate: Apple_Dist_2026 / profile: Piko (YCXBN8777M.com.tony40kt.piko)
+# 若要自動上傳 TestFlight，需在 Codemagic UI 啟用 App Store Connect integration 或設定 API key 環境變數。
 workflows:
   ios-release:
     name: Piko iOS Release
     max_build_duration: 60
     instance_type: mac_mini_m2
-    integrations:
-      app_store_connect: PikoAppStoreConnect
     environment:
       flutter: stable
       xcode: latest
@@ -20,7 +20,7 @@ workflows:
       cache_paths:
         - $HOME/.pub-cache
     scripts:
-      - name: Set up code signing
+      - name: Install signing profiles
         script: |
           xcode-project use-profiles
       - name: Get Flutter packages
@@ -35,12 +35,10 @@ workflows:
       - name: Build IPA
         script: |
           flutter build ipa --release \
+            --build-number=$(($BUILD_NUMBER)) \
+            --dart-define=REVENUECAT_API_KEY=appl_ocqkLfcJjNyQXpLrfdUjOVtvqrH \
             --export-options-plist=$HOME/export_options.plist
     artifacts:
       - build/ios/ipa/*.ipa
       - build/ios/archive/*.xcarchive
       - /tmp/xcodebuild_logs/*.log
-    publishing:
-      app_store_connect:
-        auth: integration
-        submit_to_testflight: true
