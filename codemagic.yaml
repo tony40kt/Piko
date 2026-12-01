@@ -6,7 +6,6 @@ workflows:
   ios-release:
     name: Piko iOS Release
     max_build_duration: 60
-    instance_type: mac_mini_m2
     environment:
       flutter: stable
       xcode: latest
